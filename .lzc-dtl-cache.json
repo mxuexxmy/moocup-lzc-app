@@ -1,0 +1,28 @@
+{
+  "name": "Moocup",
+  "package": "xyz.mxue.app.moocup",
+  "description": "用于创建惊艳屏幕截图的可视化编辑器",
+  "homepage": "https://github.com/jellydeck/moocup",
+  "author": "jellydeck",
+  "app_features": [],
+  "subdomain": "moocup",
+  "version": "0.0.1",
+  "iconPath": "icon.png",
+  "composePath": "docker-compose.yml",
+  "unsupported_platforms": [],
+  "lastRouteType": "from_compose",
+  "port_mappings": {
+    "moocup_8080_80": {
+      "use": true,
+      "type": "http",
+      "path": "/",
+      "targetPath": "/"
+    }
+  },
+  "image_jellydeck_moocup_latest": {
+    "originalImage": "jellydeck/moocup:latest",
+    "pushTarget": "lazycat",
+    "newImageName": "registry.lazycat.cloud/mxuexxmy/jellydeck/moocup:d3f9bcd267396af2",
+    "timestamp": "2025-08-16T11:12:45.043Z"
+  }
+}

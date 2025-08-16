@@ -1,0 +1,19 @@
+lzc-sdk-version: "0.1"
+name: Moocup
+package: xyz.mxue.app.moocup
+version: 0.0.1
+description: 用于创建惊艳屏幕截图的可视化编辑器
+homepage: https://github.com/jellydeck/moocup
+author: jellydeck
+application:
+  subdomain: moocup
+  background_task: false
+  multi_instance: false
+  gpu_accel: false
+  kvm_accel: false
+  usb_accel: false
+  routes:
+    - /=http://moocup.xyz.mxue.app.moocup.lzcapp:80/
+services:
+  moocup:
+    image: registry.lazycat.cloud/mxuexxmy/jellydeck/moocup:d3f9bcd267396af2

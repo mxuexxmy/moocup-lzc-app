@@ -1,0 +1,6 @@
+services:
+  moocup:
+    image: jellydeck/moocup:latest
+    container_name: moocup
+    ports:
+      - "8080:80"
